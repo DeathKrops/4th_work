@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>個人履歷</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <figure class="avatar">
+        <img src="head.jpg" alt="個人頭像" />
+      </figure>
+      <div class="mast">
+        <h1 class="name">涂宇辰</h1>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ===== JavaScript功能 ===== -->
+    <section class="card">
+      <h2>互動功能</h2>
+
+      <!-- 1. 顯示時間 -->
+      <p id="timeText">按下按鈕顯示現在時間</p>
+      <button type="button" onclick="showTime()">顯示時間</button>
+
+      <hr style="margin: 16px 0;">
+
+      <!-- 2. 隱藏 / 顯示學歷 -->
+      <button type="button" onclick="hideEdu()">隱藏「學歷」區塊</button>
+      <button type="button" onclick="showEdu()">顯示「學歷」區塊</button>
+
+      <hr style="margin: 16px 0;">
+      
+
+
+    <section class="card" id="eduCard">
+      <h2>學歷</h2>
+      <ul>
+        <li>國立臺東大學 資訊工程學系 — 四年級</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>專業能力</h2>
+      <ul>
+        <li>色鉛筆繪畫</li>
+        <li>C 語言</li>
+        <li>Python</li>
+        <li>書法</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>榮譽 / 獎項</h2>
+      <ul>
+        <li>高中友善校園繪畫競賽 — 優選</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>聯絡</h2>
+      <p>Email：<a href="mailto:example@mail.com">example@mail.com</a></p>
+    </section>
+
+  </main>
+</body>
+</html>
